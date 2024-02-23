@@ -3,6 +3,7 @@ Todo list:
 * Daily stats page (how much made on each day)
 * Total production stats
 * allow custom CSS
+* day switch widget
 
 
 To fix:
