@@ -2,6 +2,7 @@ Todo list:
 ---------
 * Daily stats page (how much made on each day)
 * Total production stats
+* allow custom CSS
 
 
 To fix:
